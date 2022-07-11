@@ -163,5 +163,5 @@ when you use the Divblox Application Generator.
     router that will handle requests)
 -   `divbloxPackagesRootLocal`: Specifies the root path that will host all local divblox packages
 -   `divbloxPackages`: Specifies all installed divblox packages. Packages can be either locally hosted or remotely.
--   `divbloxPackages.local`: An array containing the package names of every locally hosted divblox package
--   `divbloxPackages.remote`: An array containing the package names of every remotely hosted divblox package that has been installed
+-   `divbloxPackages.local`: An array containing the package names of every locally hosted divblox package. Packages defined in this array will be included in your project.
+-   `divbloxPackages.remote`: An array containing the package names of every remotely hosted divblox package that has been installed. Packages defined in this array will be included in your project.
