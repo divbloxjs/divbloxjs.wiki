@@ -10,11 +10,6 @@ divbloxjs is a data-driven framework that comes prepackaged with an ORM and a wr
 
 This will generate a new divbloxjs project with all prerequisites and the recommended project structure.
 
-## Configuration
-
-divbloxjs's main configuration is done in the `dxconfig.json` file. Here you can configure app-specific information, environment setup, webserver (expressjs) configuration as well as package inclusion. More detailed documentation can be found
-[here](https://github.com/divbloxjs/divbloxjs-create-app/blob/main/templates/configs/dxconfig-readme.md).
-
 ## How to build with divbloxjs
 
 divbloxjs is meant to be used in a modular way, with a few core packages already implemented, many more to come, and a package-creator for the developer to implement any further functionality they may need.
