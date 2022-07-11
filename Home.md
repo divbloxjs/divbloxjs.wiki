@@ -14,4 +14,4 @@ This will generate a new divbloxjs project with all prerequisites and the recomm
 
 divbloxjs is meant to be used in a modular way, with a few core packages already implemented, many more to come, and a package-creator for the developer to implement any further functionality they may need.
 
-Any specific functionality that the developer creates, will always reside inside of a package. Read more about [packages]()
+Any specific functionality that the developer creates, will always reside inside of a package. Read more about [packages](https://github.com/divbloxjs/divbloxjs/wiki/2.-divbloxjs-Packages)
